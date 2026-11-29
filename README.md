@@ -41,8 +41,7 @@ An interactive Excel data analytics project built using the Superstore dataset. 
 - Business insights and reporting
 
 ## Project Files
-- `Dashboards/`: Excel dashboard workbook
-- `Screenshots/`: Dashboard previews
+- `Dashboards/`: Excel dashboards screenshots
 - `Project_Report.pdf`: Project documentation
 
 ## How to Use
@@ -51,8 +50,5 @@ An interactive Excel data analytics project built using the Superstore dataset. 
 3. Navigate between the three dashboard worksheets.
 4. Use slicers to interactively filter the analysis.
 
-## Dataset
-Sample Superstore dataset. Refer to the original dataset source and its applicable terms of use.
 
-## Author
-Your Name
+
